@@ -28,4 +28,11 @@ export const mockTransactions: Transaction[] = [
   { orderId: 'ORD-2838', customer: 'Mason Rivera', date: '2026-10-18', channel: 'Online store', amount: 167.25, paymentMethod: 'Apple Pay', status: 'Completed' },
   { orderId: 'ORD-2837', customer: 'Mia Wilson', date: '2026-10-17', channel: 'Social commerce', amount: 98.0, paymentMethod: 'Mastercard', status: 'Pending' },
   { orderId: 'ORD-2836', customer: 'James Anderson', date: '2026-10-16', channel: 'Online store', amount: 256.75, paymentMethod: 'Amex', status: 'Completed' },
+  { orderId: 'ORD-2835', customer: 'Olivia Chen', date: '2026-10-12', channel: 'Online store', amount: 95.0, paymentMethod: 'Visa', status: 'Completed' },
+  { orderId: 'ORD-2834', customer: 'Marcus Johnson', date: '2026-10-10', channel: 'Marketplace', amount: 120.0, paymentMethod: 'PayPal', status: 'Completed' },
+  { orderId: 'ORD-2833', customer: 'Amara Okafor', date: '2026-10-08', channel: 'Online store', amount: 89.0, paymentMethod: 'Mastercard', status: 'Completed' },
+  { orderId: 'ORD-2832', customer: 'Sofia Martinez', date: '2026-10-06', channel: 'Online store', amount: 76.0, paymentMethod: 'Visa', status: 'Completed' },
+  { orderId: 'ORD-2831', customer: 'Noah Patel', date: '2026-10-04', channel: 'Marketplace', amount: 64.0, paymentMethod: 'Amex', status: 'Completed' },
+  { orderId: 'ORD-2830', customer: 'Leo Kim', date: '2026-10-02', channel: 'Online store', amount: 150.0, paymentMethod: 'PayPal', status: 'Completed' },
+  { orderId: 'ORD-2829', customer: 'James Anderson', date: '2026-09-29', channel: 'Online store', amount: 110.0, paymentMethod: 'Amex', status: 'Completed' },
 ]

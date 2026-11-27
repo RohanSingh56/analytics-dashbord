@@ -1,22 +1,28 @@
+import type { KpiMetric } from '../data/mockAnalytics'
 
+type KpiCardProps = {
+  metric: KpiMetric
+}
 
-function KpiCard() {
+function KpiCard({ metric }: KpiCardProps) {
+  const isPositive = metric.trend === 'up'
 
   return (
     <article className="kpi-card">
       <div className="kpi-card-topline">
-        <span className="kpi-label">xyz label</span>
+        <span className="kpi-label">{metric.label}</span>
         <span className="kpi-abbreviation" aria-hidden="true">
-          abc
+          {metric.abbreviation}
         </span>
       </div>
-      <p className="kpi-value">1,234</p>
+      <p className="kpi-value">{metric.value}</p>
       <div className="kpi-comparison">
-        <span className={`kpi-trend `}>
-          <span aria-hidden="true">up/down</span>
-          aspodasopd
+        
+        <span className={`kpi-trend ${isPositive ? 'trend-positive' : 'trend-negative'}`}>
+          <span aria-hidden="true">{isPositive ? '↗' : '↘'}</span>
+          {metric.change}
         </span>
-        <span className="kpi-period">123 period</span>
+        <span className="kpi-period">vs. previous period</span>
       </div>
     </article>
   )
